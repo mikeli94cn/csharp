@@ -6,19 +6,19 @@ Since you're also studying Java backend development, you'll find many familiar c
 
 ## 1. What does a C# backend developer do?
 
-A C# backend developer usually builds the server-side part of a web application using C#, .NET, and a database.
+A C# backend developer usually builds the server-side part of a web application using C#.NET, and a database.
 
-Client
+## Client
 
-Browser, mobile app, frontend JavaScript
+## Browser, mobile app, frontend JavaScript
 
-C# + ASP.NET Core
+## C# + ASP.NET Core
 
-HTTP APIs · Business logic · Authentication · Validation
+## HTTP APIs · Business logic · Authentication · Validation
 
-Database and external services
+## Database and external services
 
-SQL Server · PostgreSQL · Redis · Message queues
+## SQL Server · PostgreSQL · Redis · Message queues
 
 Typical responsibilities include:
 
@@ -42,9 +42,9 @@ Here is the roadmap I recommend, ordered from foundational knowledge to job-read
 
 ![Algorithmics - El Campus Tecnológico de 5 a 18 años](https://images.openai.com/static-rsc-4/nLsy4QcwJtAd8nE3CLdjeKAt_f5iwSw-Sy0g9LGyXYwrbzdFnB8_D0OmSYX9FIfiNdTz6gDC_mTNLJKFuiFSd8xexvw9yqrQ-5sPT5OKOnti55296nnaWOpsbdrszoXiyM5twC_Q5fbaIIWKnBWLgZRzDljpcLfZjU1unFOmNHU?purpose=inline)
 
-Phase 1 — C# and .NET fundamentals
+## Phase 1 — C# and .NET fundamentals
 
-Essential
+## Essential
 
 * C# syntax, variables, types, operators, control flow.
 
@@ -60,11 +60,11 @@ Essential
 
 * .NET SDK, runtime, project files, NuGet, and the CLI.
 
-![Introduction on How to Use .NET SDK CLI for Software Development on .NET Platform Using C# and VB.NET : 11 Steps - Instructables](https://images.openai.com/static-rsc-4/K7LKnf9srwxLvhdyAxLhLi43hlyLreQbT6aKwqIh9oSceWqC4NIzXTB8zyvpOQKXf0gSybrF1Agk3JhM2wuY57nI1-0IOh7G5SjWK8R0MD89aPZGu4PJky1jLO03wkqZtPeSWtK_dlM9lXOzbQA6SCTt8kSXHP4LuqL6gzpx6II?purpose=inline)
+![Introduction on How to Use .NET SDK CLI for Software Development on .NET Platform Using C# and VB.NET: 11 Steps - Instructables](https://images.openai.com/static-rsc-4/K7LKnf9srwxLvhdyAxLhLi43hlyLreQbT6aKwqIh9oSceWqC4NIzXTB8zyvpOQKXf0gSybrF1Agk3JhM2wuY57nI1-0IOh7G5SjWK8R0MD89aPZGu4PJky1jLO03wkqZtPeSWtK_dlM9lXOzbQA6SCTt8kSXHP4LuqL6gzpx6II?purpose=inline)
 
-Phase 2 — ASP.NET Core web development
+## Phase 2 — ASP.NET Core web development
 
-Essential
+## Essential
 
 * HTTP, REST, JSON, status codes, headers.
 
@@ -84,9 +84,9 @@ Essential
 
 ![Microsoft SQL Server Logo PNG, Icon Transparent Free Download](https://images.openai.com/static-rsc-4/1iGdnAMUewmuQyu7J49Fh9g5l7bCQA9yAcMrc9hVg_izVnVLtbyVS5McK0Ud1mK1RjZi2xCMVhZOPnc_I0DFBsJ-Bxtq2nNie_RSX6cdBAYIWU37WLgovmzJSiaXcJIhPu7rABGA8Tty0vRNqkj0Bzp88wtFl_EIFXw_W7Z1kBE?purpose=inline)
 
-Phase 3 — SQL and data access
+## Phase 3 — SQL and data access
 
-Essential
+## Essential
 
 * SQL: `SELECT`, `JOIN`, `GROUP BY`, subqueries.
 
@@ -104,7 +104,7 @@ Essential
 
 ![Assertion techniques to create Unit Tests in C#](https://images.openai.com/static-rsc-4/866Q4kajnxtHewBGY5W95wzGQovxf6SQTpwcfyqq-q3xtdOXJwhaGB36G88muPLRGi7yx_j5jaBUUfdvq6-Jt3k4WHmKCva8gvXMswn4FPKixzQydPDS5uNj_x7YXJGc3d7JbFRav9-ZjwhaWON7I3R4BSbSYfuJu8oTk0CWLxg?purpose=inline)
 
-Phase 4 — Testing and code quality
+## Phase 4 — Testing and code quality
 
 * Unit testing with xUnit or NUnit.
 
@@ -114,13 +114,13 @@ Phase 4 — Testing and code quality
 
 * SOLID principles and clean code.
 
-* Common design patterns: Repository, Factory, Strategy, Decorator.
+* **Common design patterns:** Repository, Factory, Strategy, Decorator.
 
 * Git, code reviews, debugging, and structured logging.
 
 ![Docker? Kubernetes?? The Simplest Explanation You’ll Ever Read | by Chamlini Dayathilake | Mar, 2026 | Medium](https://images.openai.com/static-rsc-4/pnQb5Ug4o6I9V9zrUvY33-P9l96oo8hD3OsGyuOHb1_UJiEDfsCg-23LoAmus6DNaT5TWGl6_yPSRZldNK9BaSOcAs9mnf2qk6PwSb8beJjXFRdepcczzulNQjYE-HebnySwsC32qIsLHNmfb50gixmjDI8WSI3G6E37aQAk3k8?purpose=inline)
 
-Phase 5 — Production and deployment
+## Phase 5 — Production and deployment
 
 * Linux command-line basics.
 
@@ -128,14 +128,13 @@ Phase 5 — Production and deployment
 
 * CI/CD pipelines.
 
-* Cloud basics: Azure is particularly relevant to many .NET environments; AWS is also useful.
+* **Cloud basics:** Azure is particularly relevant to many .NET environments; AWS is also useful.
 
 * Caching with Redis, background jobs, and message queues.
 
 * Basic networking, security, monitoring, and performance tuning.
 
 What should you prioritize for a first job? Master Phases 1–4, complete a real API project, and learn the essentials of Phase 5. You do not need to master Kubernetes, microservices, or every cloud service before applying for junior positions.
-
 
 ## 3. C# backend interview checklist
 
@@ -147,55 +146,55 @@ Mark a topic after you can explain it and solve a related problem.
 
 ## 0/61
 
-A. C# language and object-oriented programming
+## A. C# language and object-oriented programming
 
-0 of 14 completed
+## 0 of 14 completed
 
-Value types vs reference types
+## Value types vs reference types
 
-Class vs struct vs record
+## Class vs struct vs record
 
-Interface vs abstract class
+## Interface vs abstract class
 
-Overloading vs overriding
+## Overloading vs overriding
 
-Virtual, abstract, sealed, and static members
+## Virtual, abstract, sealed, and static members
 
-Access modifiers and encapsulation
+## Access modifiers and encapsulation
 
-Generics and collections
+## Generics and collections
 
-Dictionary and HashSet fundamentals
+## Dictionary and HashSet fundamentals
 
-Equality: ==, Equals(), GetHashCode()
+## Equality: ==, Equals(), GetHashCode()
 
-Exception handling and custom exceptions
+## Exception handling and custom exceptions
 
-LINQ: Where, Select, GroupBy, Join
+## LINQ: Where, Select, GroupBy, Join
 
-Delegates, events, and lambda expressions
+## Delegates, events, and lambda expressions
 
-Task, async/await, and cancellation tokens
+## Task, async/await, and cancellation tokens
 
-IDisposable, using, and garbage collection
+## IDisposable, using, and garbage collection
 
-B. .NET and ASP.NET Core
+## B. .NET and ASP.NET Core
 
-0 of 13 completed
+## 0 of 13 completed
 
-C. SQL and database development
+## C. SQL and database development
 
-0 of 12 completed
+## 0 of 12 completed
 
-D. Computer science and software engineering
+## D. Computer science and software engineering
 
-0 of 12 completed
+## 0 of 12 completed
 
-E. Production engineering
+## E. Production engineering
 
-0 of 10 completed
+## 0 of 10 completed
 
-Reset progressCopy checklist
+## Reset progressCopy checklist
 
 ### The 15 questions I'd prioritize first
 
@@ -254,7 +253,7 @@ Use platforms such as LeetCode for algorithm practice, but don't spend all your 
 
 Question: Given an array of integers, return the first number that appears twice when scanning from left to right. If no number repeats, return `null`.
 
-C#
+## C#
 
 ```
 static int? FirstDuplicate(int[] numbers)
@@ -285,16 +284,15 @@ Be ready to explain:
 
 Expected complexity: O(n)O(n)O(n) average time and O(n)O(n)O(n) additional space.
 
-
 ## 5. Build a portfolio project that proves your skills
 
 My strongest recommendation is to build a Student Management REST API. Since it is a good foundational backend project in Java too, you can use the same requirements to understand both ecosystems.
 
 ![Hỗ Trợ Đồ Án - Sàn thương mại bán code kiếm tiền số 1 Việt Nam](https://images.openai.com/static-rsc-4/5lbqt4dcT8IjtDsBa-wuLiAK8qbpVstIfKCGc5XqThml7PguVLmGULwuFZpqzMImYTVF5yR4qlGoYUYVPjY-jdSZzb4XNBPinRD543_p6Htvsq82ES2v1q9ifzVZfD-tK8aqnLPTnqpn6uqAD2NdN92OpqA8eAHsdZPq9cgg7ZE?purpose=inline)
 
-Project 1 — Student Management API
+## Project 1 — Student Management API
 
-Beginner to job-ready foundation
+## Beginner to job-ready foundation
 
 * Create, read, update, and delete students.
 
@@ -308,7 +306,7 @@ Beginner to job-ready foundation
 
 ![Inventory Management SaaS Dashboard UI/UX Design by Musemind SaaS for Musemind on Dribbble](https://images.openai.com/static-rsc-4/gd32Lr4sIpF2UHsCZK6HHfSiMiwDKuDluwviNVzNUOJRDR0AABZgr0jHfB9L60BhudYmmu6WNAiaEUXohiLLfrCDgeTAijl-mqXBtc8w4gJ7l1Qhjf_kM-kpn7U523D7tWPLHRO-F0yPPT447_cKvV6kvlYrpvW-ZhPVcFyFd4c?purpose=inline)
 
-Project 2 — E-commerce Backend
+## Project 2 — E-commerce Backend
 
 * Manage products, categories, customers, and orders.
 
@@ -322,7 +320,7 @@ Project 2 — E-commerce Backend
 
 ![Raven / Telary Studio](https://images.openai.com/static-rsc-4/HLlrENoxmFVrvl97gHTmCk4n2vOUjhQH92i7RXTKXPzwkExaZoDoZ_yp42wAjeprqY3vXfsyrdIUz6Ts0WMPt9fKwe8AMZIvZDAD-2UQEWNaN71hzzL7z1lIBAoWZTiPguacxSiR_JNuf9WiCduJdTmPmgQdbDdWRSs8UqRwRv0?purpose=inline)
 
-Project 3 — Production-style API
+## Project 3 — Production-style API
 
 * Add Docker and environment-specific configuration.
 
@@ -342,31 +340,31 @@ Assuming you can study around 1–2 hours per day, here is a realistic starting 
 
 ### Weeks 1–3
 
-C# foundations
+## C# foundations
 
 Learn syntax, OOP, collections, generics, exceptions, LINQ, async/await, and .NET CLI. Complete small console programs and basic algorithm exercises.
 
 ### Weeks 4–5
 
-ASP.NET Core
+## ASP.NET Core
 
 Build endpoints, learn routing and middleware, configure dependency injection, validate requests, and test APIs with HTTP files or an API client.
 
 ### Weeks 6–7
 
-SQL and EF Core
+## SQL and EF Core
 
 Practise joins, indexes, transactions, relationships, migrations, and asynchronous database operations.
 
 ### Weeks 8–9
 
-Complete your project
+## Complete your project
 
 Finish the Student Management API, write tests, implement validation and error handling, and publish the code.
 
 ### Weeks 10–12
 
-Interview simulation
+## Interview simulation
 
 Practise daily coding questions, SQL problems, C# theory, API design, project explanations, and timed mock interviews. Review weak areas and start applying to suitable roles.
 
@@ -376,43 +374,31 @@ Start with official documentation instead of collecting too many courses.
 
 ![File Sharp Logo 2023.svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/cTl9rnTFWhjFRtjw2rr1euIw98aCXKS_vtMAcNdOiyjJ8Jx4xCUo3P0jLw1tND_3qak1Xys52Ez3hb2Cb_RIo4FSzk5HhppzYv_dVb2b4mPW_QeWDXHPu5jtAjPxQAk0cr_bQGfQCuWZSpFQiahkRx48rbfN_pGo2KcRgmASM0o?purpose=inline)
 
-1. Learn C#
+### 1. Learn C#
 
 Microsoft's beginner learning materials cover writing and running C# programs, variables, control flow, methods, and programming logic.
 
 [Microsoft Learn — Developer training](https://learn.microsoft.com/en-us/training/career-paths/developer)
 
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com\&sz=32)
-
-Microsoft Learn
-
 ![ASP.NET Core logo by columan | Redbubble](https://images.openai.com/static-rsc-4/w7CMg3SFks6kTXEFwMQ-RfiQLLF8BE367fkqIyJRjiLNmEMJXhPT20tc-6d8oo6uoeJblPUuNG0yKar8pKbv9OPPnUBtEkc9pjfYvqNzEtlZrpfdNaQ11_SWpbcThrJwjqHA8TkyWpiMVrUqj4nkUhI1g9uoeOEA3CdMwESOsTg?purpose=inline)
 
-2. Learn ASP.NET Core
+### 2. Learn ASP.NET Core
 
 Follow a practical tutorial to create an API with controllers, a data model, a database context, and CRUD operations.
 
 [Microsoft Learn — Create a Web API](https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-web-api)
 
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com\&sz=32)
-
-Microsoft Learn
-
 ![ASP.NET Core From Start to Finish - IAmTimCorey](https://images.openai.com/static-rsc-4/qByjL40fRczmW3uW7EDOaAL9WDJza7SyJswZyIhwjMmpgFawAKY_gDxVfnVMKufHA_SQD5mnj4yERnDqcag4EqtG352T-b6twc0cnbULrPTh5Zap4sxTQFMQVrURVsqkWuZGPXGQp92k6j1-DWN8W-In8z0XR3eeFJo2jv4YgAs?purpose=inline)
 
-3. Learn backend fundamentals
+### 3. Learn backend fundamentals
 
 Study middleware, dependency injection, application configuration, and deployment.
 
 [Microsoft Learn — ASP.NET Core fundamentals](https://learn.microsoft.com/en-us/training/paths/aspnet-core-fundamentals/)
 
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com\&sz=32)
-
-Microsoft Learn
-
 ![Venkateshyelisetti/Portfolio](https://images.openai.com/static-rsc-4/GGCKgtL9aN2TmKqBrd4AJhRdQkp61nmBWonTr-fCFmsPEeRXOA6a_F_sA1MVvVOyWzFn95zhkYzCvzz4hhNszAD8JtnDCbH3TahiPR7Cs5iOAuFbdW8-jB36psBQ8tBqqyzMer-UWLRmubrgvZy5j0y20dCUEyhbPsGa_n5vhAc?purpose=inline)
 
-4. Practise coding tests
+### 4. Practise coding tests
 
 [LeetCode](https://leetcode.com/) — practise arrays, strings, hash tables, trees, and algorithm problems.
 
@@ -442,34 +428,34 @@ I can turn this roadmap into a structured C# Backend Developer Interview Checkli
 
 1. What is your current C# level?
 
-Beginner — new to C#
+## Beginner — new to C#
 
-I already know Java or another programming language
+## I already know Java or another programming language
 
-I already have C# or .NET experience
+## I already have C# or .NET experience
 
 2. What job are you targeting?
 
-Junior / fresh graduate
+## Junior / fresh graduate
 
-Mid-level backend developer
+## Mid-level backend developer
 
-Career switch — build foundations first
+## Career switch — build foundations first
 
 3. How much time can you study?
 
-Less than 1 hour/day
+## Less than 1 hour/day
 
-1–2 hours/day
+## 1–2 hours/day
 
-3+ hours/day
+## 3+ hours/day
 
 4. Which development environment do you use?
 
-Windows / Visual Studio
+## Windows / Visual Studio
 
-Linux / VS Code
+## Linux / VS Code
 
-Other
+## Other
 
-Build my personalized study plan
+## Build my personalized study plan
